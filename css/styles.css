@@ -209,20 +209,6 @@ h3 {
   width: 100%;
 }
 
-.button.product {
-  width: 100%;
-  margin-top: auto;
-  border-color: var(--blue);
-  color: var(--blue);
-}
-
-.button.product.is-disabled {
-  border-color: var(--line);
-  background: var(--soft);
-  color: var(--muted);
-  cursor: default;
-}
-
 .trust-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -399,7 +385,7 @@ label span {
   background: var(--soft);
 }
 
-.product-grid,
+.capacity-grid,
 .guide-points,
 .link-grid {
   display: grid;
@@ -407,7 +393,7 @@ label span {
   gap: 18px;
 }
 
-.product-card,
+.capacity-card,
 .guide-points article {
   display: flex;
   min-height: 100%;
@@ -418,7 +404,7 @@ label span {
   background: var(--panel);
 }
 
-.product-card.featured {
+.capacity-card.featured {
   border-color: rgba(31, 111, 74, 0.52);
   box-shadow: var(--shadow);
 }
@@ -434,13 +420,13 @@ label span {
   font-weight: 850;
 }
 
-.product-card p,
-.product-card li,
+.capacity-card p,
+.capacity-card li,
 .guide-points p {
   color: var(--muted);
 }
 
-.product-card ul {
+.capacity-card ul {
   margin: 4px 0 22px;
   padding-left: 18px;
 }
@@ -527,7 +513,7 @@ label span {
   .intro-section,
   .calculator-layout,
   .guide-layout,
-  .product-grid,
+  .capacity-grid,
   .link-grid {
     grid-template-columns: 1fr;
   }

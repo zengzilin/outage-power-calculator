@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "notes": "Future backend/admin systems can use this shape to inject approved promotional links. This file is not loaded by the public frontend.",
+  "placements": {
+    "capacityGuide": []
+  }
+}
