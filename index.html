@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Outage Power Calculator | Portable Power Station Size Guide</title>
+    <meta name="description" content="Calculate what size portable power station you need for an apartment power outage, router, laptop, CPAP, fridge, lights, and other essentials.">
+    <meta name="robots" content="index,follow">
+    <meta property="og:title" content="Outage Power Calculator">
+    <meta property="og:description" content="A practical static calculator for choosing backup power during apartment outages.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="/assets/outage-power-hero.jpg">
+    <link rel="canonical" href="https://your-domain.com/">
+    <link rel="stylesheet" href="/css/styles.css">
+    <script defer src="/js/app.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Outage Power Calculator",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "description": "Estimate portable power station capacity for home and apartment power outages.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Outage Power Calculator home">
+        <span class="brand-mark">OP</span>
+        <span>Outage Power Calculator</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#calculator">Calculator</a>
+        <a href="#buyers-guide">Buyer's Guide</a>
+        <a href="/guides/best-portable-power-station-for-apartment-power-outage.html">Apartment Guide</a>
+        <a href="/pages/affiliate-disclosure.html">Disclosure</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="/assets/outage-power-hero.jpg" alt="Portable power station powering apartment essentials during an outage" class="hero-image">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Free static tool for outage planning</p>
+          <h1>What Size Portable Power Station Do You Need?</h1>
+          <p class="hero-copy">Estimate backup power for apartment outages, Wi-Fi, laptops, lights, fans, CPAP machines, and fridge basics before you buy.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#calculator">Calculate watt-hours</a>
+            <a class="button secondary" href="#product-matches">Compare product tiers</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Site focus">
+        <span>Apartment outages</span>
+        <span>Hurricane season prep</span>
+        <span>CPAP runtime estimates</span>
+        <span>Amazon and brand affiliate ready</span>
+      </section>
+
+      <section class="section intro-section">
+        <div>
+          <p class="eyebrow">Trending long-tail SEO angle</p>
+          <h2>Portable power station for apartment power outage calculator</h2>
+        </div>
+        <p>This site is built around a practical search intent: people want to know how many watt-hours they need before choosing a backup battery. The calculator gives original utility, while the guides support comparison pages and affiliate links without relying on thin product summaries.</p>
+      </section>
+
+      <section id="calculator" class="section calculator-layout">
+        <div class="tool-panel">
+          <div class="section-heading compact">
+            <p class="eyebrow">Step 1</p>
+            <h2>Choose your outage essentials</h2>
+          </div>
+
+          <form id="power-form" class="device-list">
+            <label class="device-row">
+              <input type="checkbox" data-name="Wi-Fi router" data-watts="12" data-hours="12" checked>
+              <span class="device-main">Wi-Fi router</span>
+              <span class="device-meta">12W x 12h</span>
+            </label>
+            <label class="device-row">
+              <input type="checkbox" data-name="Laptop" data-watts="60" data-hours="4" checked>
+              <span class="device-main">Laptop</span>
+              <span class="device-meta">60W x 4h</span>
+            </label>
+            <label class="device-row">
+              <input type="checkbox" data-name="Phone charging" data-watts="15" data-hours="3" checked>
+              <span class="device-main">Phone charging</span>
+              <span class="device-meta">15W x 3h</span>
+            </label>
+            <label class="device-row">
+              <input type="checkbox" data-name="LED lamp" data-watts="8" data-hours="6">
+              <span class="device-main">LED lamp</span>
+              <span class="device-meta">8W x 6h</span>
+            </label>
+            <label class="device-row">
+              <input type="checkbox" data-name="Small fan" data-watts="35" data-hours="8">
+              <span class="device-main">Small fan</span>
+              <span class="device-meta">35W x 8h</span>
+            </label>
+            <label class="device-row">
+              <input type="checkbox" data-name="CPAP machine" data-watts="45" data-hours="8">
+              <span class="device-main">CPAP machine</span>
+              <span class="device-meta">45W x 8h</span>
+            </label>
+            <label class="device-row">
+              <input type="checkbox" data-name="Mini fridge" data-watts="70" data-hours="10">
+              <span class="device-main">Mini fridge</span>
+              <span class="device-meta">70W x 10h</span>
+            </label>
+          </form>
+
+          <div class="custom-device">
+            <h3>Add a custom device</h3>
+            <div class="custom-grid">
+              <label>
+                <span>Device name</span>
+                <input id="custom-name" type="text" value="Extra device">
+              </label>
+              <label>
+                <span>Watts</span>
+                <input id="custom-watts" type="number" min="1" value="25">
+              </label>
+              <label>
+                <span>Hours</span>
+                <input id="custom-hours" type="number" min="1" value="6">
+              </label>
+              <button class="button small" type="button" id="add-device">Add</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="result-panel" aria-live="polite">
+          <p class="eyebrow">Estimated need</p>
+          <div class="result-number"><span id="needed-wh">0</span> Wh</div>
+          <p id="result-summary" class="result-summary">Select devices to calculate your recommended capacity.</p>
+
+          <div class="settings-grid">
+            <label>
+              <span>Efficiency</span>
+              <select id="efficiency">
+                <option value="0.90">90%</option>
+                <option value="0.85" selected>85%</option>
+                <option value="0.80">80%</option>
+              </select>
+            </label>
+            <label>
+              <span>Reserve margin</span>
+              <select id="reserve">
+                <option value="1.10">10%</option>
+                <option value="1.20" selected>20%</option>
+                <option value="1.35">35%</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="tier-box">
+            <h3 id="tier-title">Starter backup</h3>
+            <p id="tier-copy">Good for phones, routers, lights, and short laptop use.</p>
+          </div>
+          <a class="button primary full" href="#product-matches">See matching product categories</a>
+          <p class="fine-print">Estimates are planning aids, not manufacturer runtime guarantees. Check your device label and product manual before purchase.</p>
+        </aside>
+      </section>
+
+      <section id="product-matches" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Step 2</p>
+          <h2>Affiliate-ready product tiers</h2>
+          <p>Replace the placeholder URLs with your Amazon Associates links, Impact links, CJ links, or direct brand partner links.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-min="250" data-max="500">
+            <span class="tag">300-500Wh</span>
+            <h3>Apartment essentials</h3>
+            <p>Best for Wi-Fi, phones, LED lights, tablets, and short laptop sessions.</p>
+            <ul>
+              <li>Low weight and easy storage</li>
+              <li>Usually enough for a router overnight</li>
+              <li>Good Amazon accessory bundle opportunity</li>
+            </ul>
+            <a class="button product" href="https://www.amazon.com/?tag=yourtag-20" rel="nofollow sponsored">Check Amazon options</a>
+          </article>
+
+          <article class="product-card featured" data-min="500" data-max="900">
+            <span class="tag">600-900Wh</span>
+            <h3>Router, laptop, fan, CPAP</h3>
+            <p>A practical middle tier for overnight comfort and remote-work essentials.</p>
+            <ul>
+              <li>Fits many CPAP overnight plans</li>
+              <li>Better for multi-device outages</li>
+              <li>Strong match for brand affiliate programs</li>
+            </ul>
+            <a class="button product" href="https://www.ecoflow.com/" rel="nofollow sponsored">View brand deals</a>
+          </article>
+
+          <article class="product-card" data-min="900" data-max="1600">
+            <span class="tag">1000-1500Wh</span>
+            <h3>Food, fridge, longer outages</h3>
+            <p>For users planning around refrigeration, longer outages, or several essential devices.</p>
+            <ul>
+              <li>Higher capacity and output headroom</li>
+              <li>Pairs well with solar panels</li>
+              <li>Better comparison content potential</li>
+            </ul>
+            <a class="button product" href="https://www.jackery.com/" rel="nofollow sponsored">Compare high-capacity units</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="buyers-guide" class="section guide-layout">
+        <div>
+          <p class="eyebrow">Buyer's guide</p>
+          <h2>How to pick the right backup battery</h2>
+          <p>Start with watt-hours, then check output watts, battery chemistry, recharge time, UPS behavior, noise, warranty, and return policy. For apartment use, avoid gas generators indoors and focus on battery-based power stations.</p>
+          <p>For affiliate content, keep recommendations transparent: explain who a product is for, what tradeoffs matter, and why the reader might choose Amazon versus a direct brand store.</p>
+        </div>
+        <div class="guide-points">
+          <article>
+            <h3>Capacity</h3>
+            <p>Capacity is listed in watt-hours. A 600Wh unit does not deliver all 600Wh to AC devices because inverters lose energy.</p>
+          </article>
+          <article>
+            <h3>Output</h3>
+            <p>Check continuous AC output and surge output for devices with compressors or motors.</p>
+          </article>
+          <article>
+            <h3>Compliance</h3>
+            <p>Use affiliate disclosures, no fake prices, no misleading medical claims, and keep privacy/contact pages visible.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section content-links">
+        <div class="section-heading">
+          <p class="eyebrow">SEO content cluster</p>
+          <h2>Guides included in this static project</h2>
+        </div>
+        <div class="link-grid">
+          <a href="/guides/best-portable-power-station-for-apartment-power-outage.html">Best Portable Power Station for Apartment Power Outage</a>
+          <a href="/guides/what-size-power-station-do-i-need.html">What Size Power Station Do I Need?</a>
+          <a href="/guides/portable-power-station-for-cpap.html">Portable Power Station for CPAP Runtime</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Outage Power Calculator</strong>
+        <p>Independent planning tool for home backup power. Affiliate links may earn commissions.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="/pages/about.html">About</a>
+        <a href="/pages/contact.html">Contact</a>
+        <a href="/pages/privacy-policy.html">Privacy</a>
+        <a href="/pages/terms.html">Terms</a>
+        <a href="/pages/affiliate-disclosure.html">Affiliate Disclosure</a>
+      </nav>
+    </footer>
+  </body>
+</html>
