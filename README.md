@@ -4,7 +4,7 @@ A pure static SEO tool site for the long-tail topic:
 
 `portable power station for apartment power outage calculator`
 
-It is designed for Hostinger shared hosting, static hosting, or Hostinger Node.js hosting. No build step is required.
+It is designed for Hostinger shared hosting, static hosting, or Hostinger Node.js hosting.
 
 ## Why this niche
 
@@ -24,13 +24,24 @@ It is designed for Hostinger shared hosting, static hosting, or Hostinger Node.j
 
 ## Deploy to Hostinger Node.js hosting
 
-This project also includes a minimal Node.js static server so Hostinger can detect it as a valid Node.js project.
+This project follows the same Hostinger Node.js deployment shape as `tennisplayerstory`: root-level npm scripts, a build command, and a `dist` output directory.
 
 1. Push this repository to GitHub.
 2. In Hostinger, create a Node.js app connected to this repository.
-3. Set the startup command to `npm start` if Hostinger asks for one.
-4. Leave the build command empty because this site has no build step.
-5. Use Node.js 18 or newer.
+3. Use these hPanel settings:
+
+```text
+Framework preset: Other
+Root directory: .
+Build command: npm run build
+Output directory: dist
+Entry file: server.js
+Package manager: npm
+Node version: 20.x
+```
+
+4. Set the startup command to `npm start` if Hostinger asks for one.
+5. Keep `PORT` managed by Hostinger. The server reads `process.env.PORT` automatically.
 
 ## Affiliate notes
 

@@ -2,12 +2,13 @@
   "name": "outage-power-calculator",
   "version": "1.0.0",
   "private": true,
-  "description": "Static outage power calculator site served by a minimal Node.js server.",
+  "description": "Static outage power calculator site packaged for Hostinger Node.js hosting.",
   "main": "server.js",
   "scripts": {
+    "build": "node scripts/build.js",
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }

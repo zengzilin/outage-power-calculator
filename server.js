@@ -2,7 +2,8 @@ const fs = require("fs");
 const http = require("http");
 const path = require("path");
 
-const rootDir = __dirname;
+const distDir = path.join(__dirname, "dist");
+const rootDir = fs.existsSync(path.join(distDir, "index.html")) ? distDir : __dirname;
 const port = process.env.PORT || 3000;
 
 const mimeTypes = {
@@ -61,4 +62,5 @@ const server = http.createServer((req, res) => {
 
 server.listen(port, () => {
   console.log(`Outage Power Calculator is running on port ${port}`);
+  console.log(`Serving static files from ${rootDir}`);
 });
