@@ -7,6 +7,7 @@ const tierCopy = document.querySelector("#tier-copy");
 const efficiency = document.querySelector("#efficiency");
 const reserve = document.querySelector("#reserve");
 const productCards = document.querySelectorAll(".product-card");
+const offerLinks = document.querySelectorAll("[data-offer-slot]");
 
 const tiers = [
   {
@@ -87,8 +88,35 @@ function addCustomDevice() {
   updateCalculator();
 }
 
+function applyAffiliateOffers() {
+  const offers = window.affiliateOffers || {};
+
+  offerLinks.forEach((link) => {
+    const offer = offers[link.dataset.offerSlot];
+    const hasApprovedOffer = offer && offer.active && offer.url;
+
+    if (!hasApprovedOffer) {
+      link.textContent = offer && offer.cta ? offer.cta : "Offer pending approval";
+      link.setAttribute("href", "/pages/affiliate-disclosure.html");
+      link.removeAttribute("target");
+      link.removeAttribute("rel");
+      link.setAttribute("aria-disabled", "true");
+      link.classList.add("is-disabled");
+      return;
+    }
+
+    link.textContent = offer.cta || `View ${offer.merchant || "approved"} offer`;
+    link.setAttribute("href", offer.url);
+    link.setAttribute("target", "_blank");
+    link.setAttribute("rel", "nofollow sponsored noopener");
+    link.setAttribute("aria-disabled", "false");
+    link.classList.remove("is-disabled");
+  });
+}
+
 form.addEventListener("change", updateCalculator);
 efficiency.addEventListener("change", updateCalculator);
 reserve.addEventListener("change", updateCalculator);
 addButton.addEventListener("click", addCustomDevice);
+applyAffiliateOffers();
 updateCalculator();

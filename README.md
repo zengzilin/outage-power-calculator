@@ -16,7 +16,7 @@ It is designed for Hostinger shared hosting, static hosting, or Hostinger Node.j
 ## Deploy to Hostinger static hosting
 
 1. Replace `https://your-domain.com` in `index.html`, guide pages, `sitemap.xml`, and `robots.txt`.
-2. Replace placeholder affiliate URLs and Amazon tag `yourtag-20`.
+2. Update approved affiliate offers in `js/affiliate-offers.js`.
 3. Upload all files in this folder to Hostinger `public_html`.
 4. In Hostinger File Manager, confirm `index.html` is directly inside `public_html`.
 5. Add your final `ads.txt` after Google AdSense provides your publisher ID.
@@ -45,9 +45,12 @@ Node version: 20.x
 
 ## Affiliate notes
 
+- Do not hardcode merchant URLs directly in page HTML.
+- Add approved merchant offers in `js/affiliate-offers.js` after each affiliate program accepts the site.
+- Keep inactive offers set to `active: false` so buttons do not send readers to unapproved merchants.
 - Do not hardcode Amazon prices unless they come from an approved Amazon API.
-- Use button text like "Check Amazon options" or "View brand deals".
-- Keep `rel="nofollow sponsored"` on paid or affiliate links.
+- Use button text like "View approved offer", "Compare approved options", or merchant-specific text only after approval.
+- Active paid or affiliate links are automatically marked with `rel="nofollow sponsored noopener"`.
 - Maintain the affiliate disclosure page and visible footer disclosure.
 
 ## Content expansion plan

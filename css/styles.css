@@ -216,6 +216,13 @@ h3 {
   color: var(--blue);
 }
 
+.button.product.is-disabled {
+  border-color: var(--line);
+  background: var(--soft);
+  color: var(--muted);
+  cursor: default;
+}
+
 .trust-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
